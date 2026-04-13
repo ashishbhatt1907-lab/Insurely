@@ -1,0 +1,358 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insurely – Your Personal Insurance Decoder</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">&#128737;</span>
+        <strong>Insurely</strong>
+      </div>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#trust" data-i18n="navTrust">Security</a>
+        <button class="control-btn open-login" data-i18n="navLogin">Login</button>
+      </nav>
+      <div class="controls">
+        <button class="control-btn" data-lang-switch>हिंदी</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="highlight-bar">
+          <span>AI SaaS for insurance teams</span>
+        </div>
+        <h1 class="section-title" data-i18n="heroHeadline">Insurance. Finally, Made Simple.</h1>
+        <p class="lead-copy" data-i18n="heroSub">Upload your policy. Understand everything instantly.</p>
+        <div class="hero-actions">
+          <a href="#upload" class="primary-btn" data-i18n="heroAction">Analyze My Policy</a>
+          <button class="secondary-btn" data-i18n="heroSecondary">See the experience</button>
+        </div>
+        <div class="badge-row">
+          <div class="badge">
+            <div class="badge-icon">✓</div>
+            <span>Real-time AI insight</span>
+          </div>
+          <div class="badge">
+            <div class="badge-icon">🔐</div>
+            <span>Encrypted preview mode</span>
+          </div>
+          <div class="badge">
+            <div class="badge-icon">⚡</div>
+            <span>Instant contract decoding</span>
+          </div>
+          <div class="badge">
+            <div class="badge-icon">🌐</div>
+            <span>English + Hindi support</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panels">
+        <div class="hero-card">
+          <h3 data-i18n="heroHighlight">AI-powered insurance decoding for every policy.</h3>
+          <p>Upload a file and watch Insurely extract payment timelines, hidden fees, and coverage warnings in seconds.</p>
+        <div class="hero-card">
+          <div class="glass-panel"></div>
+          <div class="card-header">
+            <strong>Live AI analysis</strong>
+            <span class="tag">beta</span>
+          </div>
+          <ul class="summary-list">
+            <li><strong>•</strong><span>Important due dates highlighted instantly.</span></li>
+            <li><strong>•</strong><span>Risk exposures surfaced in natural language.</span></li>
+            <li><strong>•</strong><span>Secure preview before you download anything.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-header">
+        <h2 class="section-title">Built for modern insurance workflows</h2>
+        <p class="section-subtitle">A premium experience that makes dense policies feel intuitive and actionable.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="icon-badge">🧠</div>
+          <h4 data-i18n="feature1">Smart Policy Summaries</h4>
+          <p data-i18n="feature1Desc">Turn dense terms into short, confident takeaways.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-badge">⏳</div>
+          <h4 data-i18n="feature2">Penalty & Deadline Alerts</h4>
+          <p data-i18n="feature2Desc">Never miss critical timelines or fee triggers.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-badge">📜</div>
+          <h4 data-i18n="feature3">Clause Simplifier</h4>
+          <p data-i18n="feature3Desc">Complex legal text becomes plain and actionable.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-badge">🌍</div>
+          <h4 data-i18n="feature4">Multi-language</h4>
+          <p data-i18n="feature4Desc">English and Hindi support across the entire experience.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-badge">🔒</div>
+          <h4 data-i18n="feature5">Secure & Private</h4>
+          <p data-i18n="feature5Desc">All processing happens on your device with safe previews.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-badge">📊</div>
+          <h4 data-i18n="feature6">Confidence Score</h4>
+          <p data-i18n="feature6Desc">AI reliability indicators help you trust every summary.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works" id="how">
+      <div class="section-header">
+        <h2 class="section-title">How it works</h2>
+        <p class="section-subtitle">Three simple steps to turn any policy into an intelligent dashboard.</p>
+      </div>
+      <div class="step-grid">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <h4 data-i18n="step1">Upload your policy</h4>
+          <p data-i18n="step1Desc">Drop a PDF or DOCX and see it instantly analyzed.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <h4 data-i18n="step2">Get structured insights</h4>
+          <p data-i18n="step2Desc">Review summary bullets, risks, dates, and payment details.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <h4 data-i18n="step3">Ask follow-up questions</h4>
+          <p data-i18n="step3Desc">Chat with the assistant about anything in your coverage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust" id="trust">
+      <div class="section-header">
+        <h2 class="section-title">Built for trust</h2>
+        <p class="section-subtitle">Everything from the interface to the workflow is designed for secure policy review.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <strong data-i18n="trust1">256-bit encryption</strong>
+          <p data-i18n="trust1Desc">Secure previews and protected documents.</p>
+        </div>
+        <div class="trust-card">
+          <strong data-i18n="trust2">No hidden fees</strong>
+          <p data-i18n="trust2Desc">Transparent results, no surprise premiums.</p>
+        </div>
+        <div class="trust-card">
+          <strong data-i18n="trust3">Policy expertise</strong>
+          <p data-i18n="trust3Desc">Designed by insurance and UX specialists.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="upload" id="upload">
+      <div class="upload-grid">
+        <div class="upload-card">
+          <h3 data-i18n="uploadTitle">Upload your policy for instant analysis</h3>
+          <p class="muted-copy" data-i18n="uploadHint">Drag & drop PDF or DOCX, or browse files.</p>
+          <div class="drop-zone">
+            <strong>Drop your document here</strong>
+            <span>PDF, DOCX</span>
+            <span class="file-chip" data-i18n="uploadNoFile">No policy selected yet.</span>
+            <button type="button" class="secondary-btn browse-button" data-i18n="uploadButton">Browse files</button>
+            <input type="file" id="policy-file" accept=".pdf,.docx" hidden />
+          </div>
+          <div class="process-state hidden">
+            <div class="process-copy">
+              <span class="analysis-stage" data-i18n="analyzing">Analyzing your policy…</span>
+              <strong>•</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="dashboard-panel">
+          <div class="dashboard-card">
+            <div class="card-header">
+              <div>
+                <strong class="upload-status" data-i18n="uploadReady">Ready to analyze</strong>
+                <p class="muted-copy">Upload a policy to see structured insights instantly.</p>
+              </div>
+              <span class="tag">Live</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric-card">
+                <strong class="health-value">Good</strong>
+                <p data-i18n="healthLabel">Policy Health</p>
+              </div>
+              <div class="metric-card">
+                <strong class="confidence-value">91%</strong>
+                <p data-i18n="confidenceLabel">AI Confidence</p>
+              </div>
+              <div class="metric-card">
+                <strong class="risk-score-value">34%</strong>
+                <p data-i18n="riskLabel">Risk score</p>
+              </div>
+            </div>
+            <div class="risk-meter"><div class="risk-meter-fill"></div></div>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-header">
+              <strong data-i18n="summaryTitle">Key summary</strong>
+              <button type="button" class="secondary-btn report-button">Download summary</button>
+            </div>
+            <ul class="summary-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-panel">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="paymentsTitle">Payment breakdown</h2>
+        <p class="section-subtitle">Clear terms and due dates help you plan ahead with confidence.</p>
+      </div>
+      <div class="dashboard-grid">
+        <div class="dashboard-left">
+          <div class="dashboard-card">
+            <div class="card-header">
+              <strong data-i18n="paymentsTitle">Payment breakdown</strong>
+              <span class="tag">Pending</span>
+            </div>
+            <div class="payment-grid"></div>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-header">
+              <strong data-i18n="risksTitle">Risks & consequences</strong>
+              <span class="tag">Attention</span>
+            </div>
+            <div class="risk-list"></div>
+          </div>
+        </div>
+        <div class="dashboard-right">
+          <div class="dashboard-card">
+            <div class="card-header">
+              <strong data-i18n="timelineTitle">Important dates</strong>
+              <span class="tag">Timeline</span>
+            </div>
+            <div class="timeline-list"></div>
+          </div>
+          <div class="dashboard-card">
+            <div class="card-header">
+              <strong data-i18n="clausesTitle">Clause simplifier</strong>
+              <span class="tag">Simplified</span>
+            </div>
+            <div class="clause-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chat-panel">
+      <div class="chat-card">
+        <div class="card-header">
+          <div>
+            <strong data-i18n="chatTitle">Ask anything about your policy</strong>
+            <p class="muted-copy" data-i18n="chatHint">Type a question or choose one of the smart prompts.</p>
+          </div>
+          <span class="tag">AI</span>
+        </div>
+        <div class="chat-window">
+          <div class="message ai">
+            <strong>Insurely</strong>
+            <p>Hi! I'm your AI policy assistant. Upload a policy above and ask me anything about it.</p>
+          </div>
+        </div>
+        <div class="suggested-questions">
+          <button type="button" class="suggested-chip" data-i18n="suggested1">What happens if I miss a payment?</button>
+          <button type="button" class="suggested-chip" data-i18n="suggested2">Explain this clause in simple terms</button>
+          <button type="button" class="suggested-chip" data-i18n="suggested3">Is my coverage enough?</button>
+          <button type="button" class="suggested-chip" data-i18n="suggested4">What is covered under this policy?</button>
+          <button type="button" class="suggested-chip" data-i18n="suggested5">How do I file a claim?</button>
+        </div>
+        <form class="chat-form">
+          <input class="chat-input" type="text" placeholder="Ask about your policy" data-i18n-placeholder="chatInput" />
+          <button class="chat-submit primary-btn" type="button" data-i18n="sendLabel">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span data-i18n="footer">Trusted by modern teams and individual policyholders.</span>
+      <div class="footer-links">
+        <a href="#" data-i18n="terms">Terms</a>
+        <a href="#" data-i18n="privacy">Privacy</a>
+        <a href="#" data-i18n="help">Help</a>
+      </div>
+    </footer>
+
+    <div class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close">✕</button>
+        <div class="modal-header">
+          <div>
+            <h3 class="modal-title" data-i18n="loginTitle">Log in to Insurely</h3>
+            <p class="muted-copy">Secure access to your personal policy dashboard.</p>
+          </div>
+        </div>
+        <form class="login-form auth-grid">
+          <input class="auth-input" type="email" placeholder="Work email" data-i18n-placeholder="loginEmail" required />
+          <input class="auth-input" type="password" placeholder="Password" data-i18n-placeholder="loginPassword" required />
+          <div class="auth-actions">
+            <button type="submit" class="primary-btn" data-i18n="loginAction">Continue</button>
+          </div>
+          <p class="signup-link">Don't have an account? <button type="button" class="link-btn" id="toggle-signup">Sign up</button></p>
+        </form>
+        <form class="signup-form auth-grid" style="display:none;">
+          <input class="auth-input" type="text" placeholder="Full name" required />
+          <input class="auth-input" type="email" placeholder="Work email" required />
+          <input class="auth-input" type="password" placeholder="Password" required />
+          <input class="auth-input" type="password" placeholder="Confirm password" required />
+          <div class="auth-actions">
+            <button type="submit" class="primary-btn">Create account</button>
+          </div>
+          <p class="signup-link">Already have an account? <button type="button" class="link-btn" id="toggle-login">Log in</button></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="report-modal" aria-hidden="true">
+      <div class="report-card">
+        <button class="report-close">✕</button>
+        <h3 data-i18n="reportTitle">Summary report ready</h3>
+        <p class="muted-copy" data-i18n="reportSub">A polished policy brief for stakeholders or your own records.</p>
+        <div class="metric-grid" style="margin-top:24px;">
+          <div class="metric-card">
+            <strong>34%</strong>
+            <p data-i18n="riskLabel">Risk score</p>
+          </div>
+          <div class="metric-card">
+            <strong>91%</strong>
+            <p data-i18n="confidenceLabel">AI Confidence</p>
+          </div>
+          <div class="metric-card">
+            <strong>Good</strong>
+            <p data-i18n="healthLabel">Policy Health</p>
+          </div>
+        </div>
+        <button class="primary-btn report-download" style="margin-top:24px;" data-i18n="reportDownload">Download report</button>
+      </div>
+    </div>
+
+    <div class="toast"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
